@@ -73,9 +73,9 @@ Cada script é uma técnica de *engenharia de prompt* pensada para trazer **resp
 
 ```text
 AukLab/
-├── 📄 AukLab___Scripts_de_Precisão_para_IA.html   # o projeto completo
+├── 📄 index.html   
 ├── 🖼️ assets/
-│   └── preview.png                                 # imagem usada neste README
+│   └── banner.png                                 
 ├── 📜 LICENSE
 └── 📘 README.md
 ```
