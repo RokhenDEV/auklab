@@ -13,7 +13,7 @@
 
 <br>
 
-<img src="assets/preview.png" alt="Prévia do AukLab" width="900">
+<img src="assets/banner.png" alt="Banner do AukLab" width="900">
 
 </div>
 
