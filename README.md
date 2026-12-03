@@ -7,7 +7,7 @@
 **Scripts de precisão para IA — prompts prontos para copiar, colar e obter respostas melhores.** 🎯
 
 ![Scripts](https://img.shields.io/badge/scripts-+100-39ff8f?style=for-the-badge&labelColor=0d0f10)
-![Categorias](https://img.shields.io/badge/categorias-48-1fae63?style=for-the-badge&labelColor=0d0f10)
+![Categorias](https://img.shields.io/badge/categorias-+40-1fae63?style=for-the-badge&labelColor=0d0f10)
 ![HTML](https://img.shields.io/badge/HTML%20%2B%20CSS%20%2B%20JS-puro-ffcf4d?style=for-the-badge&labelColor=0d0f10)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-00eaff?style=for-the-badge&labelColor=0d0f10)
 
