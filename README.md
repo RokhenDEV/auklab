@@ -1,19 +1,19 @@
 <div align="center">
 
-# 🧪 AukLab
+<img src="assets/banner.png" alt="AukLab — Scripts de Precisão para IA" width="100%">
 
-### `$ biblioteca_de_scripts --modo=precisao_maxima`
+<br><br>
 
 **Scripts de precisão para IA — prompts prontos para copiar, colar e obter respostas melhores.** 🎯
 
-![Scripts](https://img.shields.io/badge/scripts-+100-39ff8f?style=for-the-badge&labelColor=0d0f10)
-![Categorias](https://img.shields.io/badge/categorias-+40-1fae63?style=for-the-badge&labelColor=0d0f10)
+![Scripts](https://img.shields.io/badge/scripts-191-39ff8f?style=for-the-badge&labelColor=0d0f10)
+![Categorias](https://img.shields.io/badge/categorias-48-1fae63?style=for-the-badge&labelColor=0d0f10)
 ![HTML](https://img.shields.io/badge/HTML%20%2B%20CSS%20%2B%20JS-puro-ffcf4d?style=for-the-badge&labelColor=0d0f10)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-00eaff?style=for-the-badge&labelColor=0d0f10)
 
 <br>
 
-<img src="assets/banner.png" alt="Banner do AukLab" width="900">
+[![Acessar o site](https://img.shields.io/badge/%F0%9F%9A%80%20ACESSAR%20O%20SITE-rokhendev.github.io%2Fauklab-39ff8f?style=for-the-badge&labelColor=0d0f10)](https://rokhendev.github.io/auklab/)
 
 </div>
 
@@ -58,12 +58,13 @@ Cada script é uma técnica de *engenharia de prompt* pensada para trazer **resp
 
 ## 🚀 Como usar
 
-1. 📥 **Baixe** ou clone este repositório
-2. 🌐 **Abra** o arquivo HTML no navegador (duplo clique)
-3. 🔎 **Escolha** uma categoria e encontre o script
-4. 📋 Clique em **copiar script**
-5. ✏️ **Substitua** os campos entre `[COLCHETES]` pelos seus dados
-6. 🤖 **Cole** na sua IA favorita e pronto!
+É só acessar o site, sem baixar nada e sem instalar nada: 👉 **[rokhendev.github.io/auklab](https://rokhendev.github.io/auklab/)**
+
+1. 🌐 **Acesse** o link acima
+2. 🔎 **Escolha** uma categoria e encontre o script
+3. 📋 Clique em **copiar script**
+4. ✏️ **Substitua** os campos entre `[COLCHETES]` pelos seus dados
+5. 🤖 **Cole** na sua IA favorita e pronto!
 
 > 💡 **Dica:** os scripts marcados como **Sistema** vão nas configurações ou instruções personalizadas da IA, não no chat.
 
@@ -73,9 +74,9 @@ Cada script é uma técnica de *engenharia de prompt* pensada para trazer **resp
 
 ```text
 AukLab/
-├── 📄 index.html   
+├── 📄 AukLab___Scripts_de_Precisão_para_IA.html   # o projeto completo
 ├── 🖼️ assets/
-│   └── banner.png                                 
+│   └── banner.png                                  # banner usado neste README
 ├── 📜 LICENSE
 └── 📘 README.md
 ```
